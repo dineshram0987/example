@@ -19,8 +19,8 @@ jobs:
       - name: Log in to Docker Hub 
         uses: docker/login-action@v3 
         with: 
-          username: ${{ secrets.DOCKERHUB_USERNAME }} 
-          password: ${{ secrets.DOCKERHUB_TOKEN }} 
+          username: ${{ secrets.DOCKERHUB_USERNAME1 }} 
+          password: ${{ secrets.DOCKERHUB_TOKEN1 }} 
   
       - name: Build and push image 
         uses: docker/build-push-action@v6 
@@ -28,4 +28,4 @@ jobs:
           context: . 
           file: ./Dockerfile 
           push: true 
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/student-example:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME1 }}/student-example:latest
